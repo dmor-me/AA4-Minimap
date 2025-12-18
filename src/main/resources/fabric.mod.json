@@ -12,10 +12,12 @@
     "client": ["folk.sisby.antique_atlas_minimap.AntiqueAtlasMinimap"]
   },
   "depends": {
-    "fabricloader": ">=0.14.0",
-    "minecraft": "1.20.1",
-    "fabric-api": ">=0.92.2",
-    "antique_atlas": "*",
-    "surveyor": "*"
+    "fabricloader": ">=0.16.14",
+    "minecraft": ">=1.21.1",
+    "fabric-api": ">=0.115.6+1.21.1",
+    "antique_atlas": ">=3.0.0+1.21",
+    "surveyor": ">=1.0.0+1.21"
   }
 }
+
+

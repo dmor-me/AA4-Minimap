@@ -17,10 +17,6 @@ dependencyResolutionManagement {
     }
 }
 
-includeBuild("../antique-atlas") {
-    dependencySubstitution {
-        substitute(module("folk.sisby:antique-atlas")).using(project(":"))
-    }
-}
 
 rootProject.name = "aa4-minimap"
+
